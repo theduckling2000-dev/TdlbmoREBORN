@@ -8,5 +8,10 @@
     "percentToQualify": "77",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "WPopoff",
+            "link": "https://www.youtube.com/watch?v=tzktbk4YsaY",
+            "percent": 100,
+            "hz": 360
     ]
 }
