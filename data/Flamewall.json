@@ -3,14 +3,14 @@
     "name": "Flamewall",
     "author": "Narwall",
     "creators": ["Too many to list"],
-    "verifier": "Trick",
-    "verification": "https://www.youtube.com/watch?v=wC5GWWZTEpE",
+    "verifier": "ZLevii",
+    "verification": "https://www.youtube.com/watch?v=LCd1aljMPWs",
     "percentToQualify": "79",
     "password": "Free To Copy",
     "records": [
         {
-            "user": "zLevii",
-            "link": "https://www.youtube.com/watch?v=LCd1aljMPWs",
+            "user": "Trick",
+            "link": "https://www.youtube.com/watch?v=wC5GWWZTEpE",
             "percent": 100,
             "hz": 240
         },
